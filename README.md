@@ -5,10 +5,11 @@ A responsive, semantic HTML portfolio and ATS-readable online resume.
 ## Local preview
 Open `index.html` in a browser.
 
-## Deployment
-The GitHub Actions workflow in `.github/workflows/pages.yml` publishes the site to GitHub Pages whenever changes are pushed to `main`, and also supports manual runs.
-
-After the first workflow run, check **Settings → Pages** for the published URL and deployment status.
+## Publish with GitHub Pages
+1. Open **Settings → Pages** in this repository.
+2. Under **Build and deployment**, set **Source** to **Deploy from a branch**.
+3. Choose branch **main** and folder **/(root)**, then select **Save**.
+4. GitHub will publish the `index.html` file. The expected URL is `https://tmpoorvika09.github.io/Profile/`.
 
 ## Before sharing with recruiters
 Verify the wording and dates of education, project contributions, technology stacks and certifications. Add measurable project outcomes and repository links where available. Remove any skill that you cannot confidently explain in an interview.
